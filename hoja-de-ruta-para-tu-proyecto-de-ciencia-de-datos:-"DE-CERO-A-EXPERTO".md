@@ -11,3 +11,23 @@ Esta metáfora nos **sirve de inspiración para abordar el aprendizaje de la cie
 
 El propósito de este proyecto es _documentar esta experiencia_ DE **CERO A EXPERTO**, esperando que este ejemplo pueda empoderar a las personas a desarrollar habilidades y conocimientos en ciencia de datos y machine learning, permitiéndoles enfrentar y resolver problemas del mundo real en diversos campos. Al sumergirnos en este emocionante viaje, esperamos no solo adquirir valiosas habilidades técnicas, sino también cultivar un enfoque de aprendizaje continuo y una mentalidad de crecimiento que nos permita superar los desafíos y alcanzar nuestras metas.
 
+## 2. Introducción:
+Presenta una descripción general de tu proyecto, incluyendo los objetivos, el contexto y la motivación detrás de él. También puedes mencionar brevemente las técnicas y algoritmos que planeas utilizar.
+
+## 3. Metodología: 
+Describe el enfoque que seguirás para abordar el problema y las técnicas de modelado y análisis de datos que utilizarás. Incluye detalles sobre la adquisición y preprocesamiento de datos, la selección de características y la construcción del modelo.
+
+## 4. Datos: 
+Proporciona información sobre los conjuntos de datos que utilizarás en el proyecto, incluyendo la fuente, la estructura y cualquier información relevante sobre los atributos y las variables objetivo.
+
+## 5. Evaluación:
+Explica cómo evaluarás el rendimiento de tus modelos y qué métricas utilizarás para medir su efectividad. Describe también cómo abordarás cualquier problema de desequilibrio de clases o sesgo en los datos.
+
+## 6. Resultados:
+Presenta los resultados de tus modelos y analiza su rendimiento en relación con las métricas de evaluación que hayas seleccionado. Comenta los hallazgos y las implicaciones de tus resultados en el contexto del problema que estás abordando.
+
+## 7. Conclusiones y trabajo futuro: 
+Resume tus hallazgos y discute las lecciones aprendidas durante el proyecto. También puedes mencionar posibles mejoras o extensiones de tu trabajo, así como cualquier limitación que hayas identificado.
+
+## 8.Referencias: 
+Incluye una lista de recursos y referencias que hayas utilizado o consultado durante el desarrollo de tu proyecto.
