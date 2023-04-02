@@ -1,0 +1,18 @@
+Welcome to the DS wiki!
+C<<!DOCTYPE html>
+<html>
+<head>
+<style>
+  .resized-image {
+    width: 5%; /* Cambia el tamaño de la imagen al 25% de su tamaño original */
+    height: 10%; /* Ajusta la altura proporcionalmente para mantener la relación de aspecto */
+  }
+</style>
+</head>
+<body>
+
+<img class="resized-image" src="https://st1.uvnimg.com/dims4/default/7831b3d/2147483647/thumbnail/1024x576%3E/quality/75/?url=http%3A%2F%2Fuvn-brightspot.s3.amazonaws.com%2Fed%2F1e%2F9006d9a0459bba79832fad55059f%2Frobert-downey-jr-iron-man.jpg" alt="Tony Stark">
+
+</body>
+</html>>
+[Tony Stark = tú en época de exámenes.](https://st1.uvnimg.com/dims4/default/7831b3d/2147483647/thumbnail/1024x576%3E/quality/75/?url=http%3A%2F%2Fuvn-brightspot.s3.amazonaws.com%2Fed%2F1e%2F9006d9a0459bba79832fad55059f%2Frobert-downey-jr-iron-man.jpg)
